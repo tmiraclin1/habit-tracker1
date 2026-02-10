@@ -1,0 +1,46 @@
+body {
+  background: linear-gradient(135deg, #fdf6f0, #f1f7ff);
+  font-family: "Quicksand", sans-serif;
+}
+
+h2 {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+
+.card {
+  border: none;
+  border-radius: 18px;
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.table {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.table-light th {
+  background: #f7efe5 !important;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 20px;
+  background: #eee;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #a8e6cf, #b8c0ff);
+}
+
+.btn {
+  border-radius: 12px;
+}
+
+td div:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
